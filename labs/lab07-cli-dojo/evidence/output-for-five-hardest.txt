@@ -1,17 +1,205 @@
-echo === 16: svchost.exe with running services === >> C:\dojo\evidence\output-for-five-hardest.txt
-tasklist /svc /fi "IMAGENAME eq svchost.exe" >> C:\dojo\evidence\output-for-five-hardest.txt
+=== 16: svchost.exe with running services ===
 
-echo === 7: count .dll files in System32 === >> C:\dojo\evidence\output-for-five-hardest.txt
-dir /b C:\Windows\System32\*.dll | find /c /v "" >> C:\dojo\evidence\output-for-five-hardest.txt
+Image Name                     PID Services
+========================= ======== ============================================
+svchost.exe                    992 BrokerInfrastructure, DcomLaunch, PlugPlay,
+                                   Power, SystemEventsBroker
+svchost.exe                    568 RpcEptMapper, RpcSs
+svchost.exe                    936 LSM
+svchost.exe                   1148 BDESVC
+svchost.exe                   1228 NcbService
+svchost.exe                   1236 lmhosts
+svchost.exe                   1244 TimeBrokerSvc
+svchost.exe                   1260 CoreMessagingRegistrar
+svchost.exe                   1348 Schedule
+svchost.exe                   1388 ProfSvc
+svchost.exe                   1484 nsi
+svchost.exe                   1504 DispBrokerDesktopSvc
+svchost.exe                   1548 UserManager
+svchost.exe                   1604 netprofm
+svchost.exe                   1916 Dnscache
+svchost.exe                   1948 EventLog
+svchost.exe                   2036 SysMain
+svchost.exe                   2044 EventSystem
+svchost.exe                   1048 Themes
+svchost.exe                   2084 Dhcp
+svchost.exe                   2120 SENS
+svchost.exe                   2204 AudioEndpointBuilder
+svchost.exe                   2220 FontCache
+svchost.exe                   2284 WinHttpAutoProxySvc
+svchost.exe                   2340 Audiosrv
+svchost.exe                   2400 TextInputManagementService
+svchost.exe                   2464 StateRepository
+svchost.exe                   2500 Wcmsvc
+svchost.exe                   2508 DusmSvc
+svchost.exe                   2596 ShellHWDetection
+svchost.exe                   2808 CryptSvc
+svchost.exe                   2816 BFE, mpssvc
+svchost.exe                   2852 LanmanWorkstation
+svchost.exe                   2252 RmSvc
+svchost.exe                   3160 DiagTrack
+svchost.exe                   3168 camsvc
+svchost.exe                   3180 DPS
+svchost.exe                   3208 iphlpsvc
+svchost.exe                   3292 LanmanServer
+svchost.exe                   3316 TrkWks
+svchost.exe                   3324 Winmgmt
+svchost.exe                   3352 WpnService
+svchost.exe                   3644 WSAIFabricSvc
+svchost.exe                   1940 webthreatdefsvc
+svchost.exe                   4052 Appinfo
+svchost.exe                   4348 CDPUserSvc_5a2fd
+svchost.exe                   4360 webthreatdefusersvc_5a2fd
+svchost.exe                   4424 WpnUserService_5a2fd
+svchost.exe                    932 TokenBroker
+svchost.exe                   4968 CDPSvc
+svchost.exe                   1284 WdiSystemHost
+svchost.exe                   5056 PcaSvc
+svchost.exe                   4604 cbdhsvc_5a2fd
+svchost.exe                   5888 UdkUserSvc_5a2fd
+svchost.exe                   6100 LicenseManager
+svchost.exe                   4092 InventorySvc
+svchost.exe                   7452 StorSvc
+svchost.exe                   7772 UsoSvc
+svchost.exe                   3680 W32Time
+svchost.exe                   3616 whesvc
+svchost.exe                   2388 wscsvc
+svchost.exe                   7736 SSDPSRV
+svchost.exe                   5344 lfsvc
+svchost.exe                   7644 AppXSvc
+svchost.exe                   4452 InstallService
+svchost.exe                    500 wuauserv
+svchost.exe                   7196 ClipSVC
+svchost.exe                   3656 gpsvc
+=== 7: count .dll files in System32 ===
+3444
+=== 19: mirror C:\dojo skipping *.txt with log ===
 
-echo === 19: mirror C:\dojo skipping *.txt with log === >> C:\dojo\evidence\output-for-five-hardest.txt
-robocopy C:\dojo C:\dojo-copy /mir /xf *.txt /log:C:\Users\Daler\robocopy.log >> C:\dojo\evidence\output-for-five-hardest.txt
-type C:\Users\Daler\robocopy.log >> C:\dojo\evidence\output-for-five-hardest.txt
+ Log File : C:\Users\Daler\robocopy.log
+=== 15: start and end Notepad ===
+SUCCESS: Sent termination signal to the process "Notepad.exe" with PID 5088.
+=== 17: files in C:\Windows\Logs changed in last 7 days ===
 
-echo === 15: start and end Notepad === >> C:\dojo\evidence\output-for-five-hardest.txt
-start notepad
-timeout /t 1 /nobreak > nul
-taskkill /im notepad.exe >> C:\dojo\evidence\output-for-five-hardest.txt
-
-echo === 17: files in C:\Windows\Logs changed in last 7 days === >> C:\dojo\evidence\output-for-five-hardest.txt
-forfiles /p C:\Windows\Logs /s /d -7 >> C:\dojo\evidence\output-for-five-hardest.txt 2>&1
+"CBS"
+"DISM"
+"IsolationSession.log"
+"MoSetup"
+"NetSetup"
+"PITR"
+"SetupCleanupTask"
+"WinREAgent"
+"CbsPersist_20261122171941.log"
+"CbsPersist_20261122191343.log"
+"container.etl"
+"FilterList.log"
+ERROR: Access is denied for "C:\Windows\Logs\MeasuredBoot\".
+"ActionList.xml"
+"DeviceInventory.xml"
+"PFL_Package_for_RollupFix~~amd64~~26100.9974.1.23.xml"
+"UpdateAgent.Old.log"
+"diagerr.xml"
+"diagwrn.xml"
+"setupact.log"
+"setuperr.log"
+"SIH.20261115.224703.012.1.etl"
+"SIH.20261122.224302.740.1.etl"
+"waasmedic.20261027_131154_031.etl"
+"waasmedic.20261027_131940_645.etl"
+"waasmedic.20261027_132228_482.etl"
+"waasmedic.20261027_132929_153.etl"
+"waasmedic.20261027_133146_166.etl"
+"waasmedic.20261027_133534_551.etl"
+"waasmedic.20261027_133910_380.etl"
+"waasmedic.20261027_134640_634.etl"
+"waasmedic.20261027_135126_656.etl"
+"waasmedic.20261027_135544_657.etl"
+"waasmedic.20261027_141959_649.etl"
+"waasmedic.20261027_160020_614.etl"
+"waasmedic.20261027_160259_920.etl"
+"waasmedic.20261101_070454_193.etl"
+"waasmedic.20261101_070803_584.etl"
+"waasmedic.20261101_074717_493.etl"
+"waasmedic.20261101_075110_893.etl"
+"waasmedic.20261101_080425_105.etl"
+"waasmedic.20261101_081732_128.etl"
+"waasmedic.20261101_081908_725.etl"
+"waasmedic.20261101_082004_180.etl"
+"waasmedic.20261101_082048_341.etl"
+"waasmedic.20261101_082314_452.etl"
+"waasmedic.20261101_082734_514.etl"
+"waasmedic.20261115_164629_151.etl"
+"waasmedic.20261115_165116_023.etl"
+"waasmedic.20261115_165541_059.etl"
+"waasmedic.20261115_165859_197.etl"
+"waasmedic.20261115_170133_119.etl"
+"waasmedic.20261115_170418_415.etl"
+"waasmedic.20261115_170822_007.etl"
+"waasmedic.20261115_171118_866.etl"
+"waasmedic.20261115_171413_741.etl"
+"waasmedic.20261115_172102_417.etl"
+"waasmedic.20261115_172326_856.etl"
+"waasmedic.20261115_180823_009.etl"
+"waasmedic.20261115_184431_951.etl"
+"waasmedic.20261115_184928_546.etl"
+"waasmedic.20261115_185133_739.etl"
+"waasmedic.20261115_185442_301.etl"
+"waasmedic.20261115_185729_390.etl"
+"waasmedic.20261115_190820_694.etl"
+"waasmedic.20261122_164229_108.etl"
+"waasmedic.20261122_164729_266.etl"
+"waasmedic.20261122_165319_522.etl"
+"waasmedic.20261122_165408_852.etl"
+"waasmedic.20261122_165639_388.etl"
+"waasmedic.20261122_165821_004.etl"
+"waasmedic.20261122_170102_438.etl"
+"waasmedic.20261122_170858_321.etl"
+"waasmedic.20261122_171803_953.etl"
+"waasmedic.20261122_171921_422.etl"
+"waasmedic.20261122_172557_687.etl"
+"waasmedic.20261122_173020_550.etl"
+"waasmedic.20261122_173312_543.etl"
+"waasmedic.20261122_174027_122.etl"
+"waasmedic.20261122_174550_572.etl"
+"waasmedic.20261122_183028_742.etl"
+"waasmedic.20261122_183221_867.etl"
+"waasmedic.20261122_183707_590.etl"
+"waasmedic.20261122_184249_992.etl"
+"waasmedic.20261122_184914_770.etl"
+"waasmedic.20261122_190837_251.etl"
+"waasmedic.20261122_191343_032.etl"
+"waasmedic.20261122_191823_982.etl"
+"waasmedic.20261122_192329_018.etl"
+"WindowsUpdate.20261115.224705.778.1.etl"
+"WindowsUpdate.20261115.224705.778.2.etl"
+"WindowsUpdate.20261115.224705.778.3.etl"
+"WindowsUpdate.20261115.224705.778.4.etl"
+"WindowsUpdate.20261122.224320.047.1.etl"
+"WindowsUpdate.20261122.224615.994.1.etl"
+"WindowsUpdate.20261122.224615.994.10.etl"
+"WindowsUpdate.20261122.224615.994.11.etl"
+"WindowsUpdate.20261122.224615.994.12.etl"
+"WindowsUpdate.20261122.224615.994.13.etl"
+"WindowsUpdate.20261122.224615.994.14.etl"
+"WindowsUpdate.20261122.224615.994.15.etl"
+"WindowsUpdate.20261122.224615.994.16.etl"
+"WindowsUpdate.20261122.224615.994.17.etl"
+"WindowsUpdate.20261122.224615.994.18.etl"
+"WindowsUpdate.20261122.224615.994.19.etl"
+"WindowsUpdate.20261122.224615.994.2.etl"
+"WindowsUpdate.20261122.224615.994.20.etl"
+"WindowsUpdate.20261122.224615.994.21.etl"
+"WindowsUpdate.20261122.224615.994.22.etl"
+"WindowsUpdate.20261122.224615.994.23.etl"
+"WindowsUpdate.20261122.224615.994.24.etl"
+"WindowsUpdate.20261122.224615.994.25.etl"
+"WindowsUpdate.20261122.224615.994.26.etl"
+"WindowsUpdate.20261122.224615.994.3.etl"
+"WindowsUpdate.20261122.224615.994.4.etl"
+"WindowsUpdate.20261122.224615.994.5.etl"
+"WindowsUpdate.20261122.224615.994.6.etl"
+"WindowsUpdate.20261122.224615.994.7.etl"
+"WindowsUpdate.20261122.224615.994.8.etl"
+"WindowsUpdate.20261122.224615.994.9.etl"
+"WindowsUpdate.20261123.003037.637.1.etl"
+"WindowsUpdate.20261123.003037.637.2.etl"
+"WindowsUpdate.20261123.003037.637.3.etl"
