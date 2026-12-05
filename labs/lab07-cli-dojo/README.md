@@ -1,5 +1,5 @@
 # Lab 7 — CLI dojo
-Pair: Daler · Started: 03:17 PM · Finished: 03:52 PM
+Pair: Daler (single-person work) · Started: 03:17 PM · Finished: 03:52 PM
 
 | # | Challenge | Command | Time |
 |---|-----------|---------|------|
@@ -29,11 +29,14 @@ Pair: Daler · Started: 03:17 PM · Finished: 03:52 PM
 - 19: `robocopy /?` — `/mir` mirrors the directory tree, `/xf *.txt` excludes `.txt` files, and `/log:C:\Users\Daler\robocopy.log` writes the operation log to a file.
 
 ## Five hardest
-`evidence/output-for-five-hardest.txt` — output of challenges 16, 7, 19, 15, 17 (chosen due to command length and documentation/switch overhead).
+`evidence/output-for-five-hardest.txt` — output of challenges 7, 15, 16, 17, and 19:
+- **7 & 15 (Syntax & command complexity):** Combining multiple command keywords, switches, pipes (`|`), and chained execution (`dir /b ... | find /c /v ""` and pairing `start` with `taskkill /im`).
+- **16 & 17 (Data & output assessment):** Filtering and interpreting dense system output across hosted `svchost.exe` services and recursive `C:\Windows\Logs` modification dates.
+- **19 (Validity & permission troubleshooting):** Verifying file exclusion and mirroring behavior after diagnosing an `Access is denied` log path error and re-running the command with a user-writable log destination.
 
 ## What did not work the first time
 - Challenge 10: Initially pinged my own IPv4 address (`10.0.2.15`) instead of the Default Gateway (`10.0.2.1`), then re-ran with the gateway IP.
-- Challenge 19: Writing the log file directly to `C:\dojo-copy.log` failed with `ERROR 5 Access is denied` because a standard user cannot create files in the root of `C:\`; changing the log path to `C:\Users\Daler\robocopy.log` succeeded.
+- Challenge 19: Writing the log file directly to `C:\dojo-copy.log` failed with `ERROR 5 Access is denied` because a standard user cannot create files in the root of `C:\`; changing the log path to `C:\Users\Daler\robocopy.log` via administrator command line succeeded.
 
 ## AI use
-- Used Gemini to clarify Windows CMD flags and format the README table; executed and verified every command personally in `win-test`.
+- Used Gemini to clarify Windows CMD flags and format the README table; executed and verified every command personally in `lab02-windows`.
