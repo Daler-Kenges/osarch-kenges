@@ -1,1 +1,17 @@
+echo === 16: svchost.exe with running services === >> C:\dojo\evidence\output-for-five-hardest.txt
+tasklist /svc /fi "IMAGENAME eq svchost.exe" >> C:\dojo\evidence\output-for-five-hardest.txt
 
+echo === 7: count .dll files in System32 === >> C:\dojo\evidence\output-for-five-hardest.txt
+dir /b C:\Windows\System32\*.dll | find /c /v "" >> C:\dojo\evidence\output-for-five-hardest.txt
+
+echo === 19: mirror C:\dojo skipping *.txt with log === >> C:\dojo\evidence\output-for-five-hardest.txt
+robocopy C:\dojo C:\dojo-copy /mir /xf *.txt /log:C:\Users\Daler\robocopy.log >> C:\dojo\evidence\output-for-five-hardest.txt
+type C:\Users\Daler\robocopy.log >> C:\dojo\evidence\output-for-five-hardest.txt
+
+echo === 15: start and end Notepad === >> C:\dojo\evidence\output-for-five-hardest.txt
+start notepad
+timeout /t 1 /nobreak > nul
+taskkill /im notepad.exe >> C:\dojo\evidence\output-for-five-hardest.txt
+
+echo === 17: files in C:\Windows\Logs changed in last 7 days === >> C:\dojo\evidence\output-for-five-hardest.txt
+forfiles /p C:\Windows\Logs /s /d -7 >> C:\dojo\evidence\output-for-five-hardest.txt 2>&1
