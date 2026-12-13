@@ -1,5 +1,5 @@
 # Lab 8 — Bandit 0–12, and my first bash script
-Pair: Kenges / PartnerSurname · Date: 2026-12-13
+Pair: Daler Kenges (single person work) · Date: 2026-12-13
 
 ## Levels
 
@@ -32,3 +32,9 @@ During Level 12 unpacking, running `mv out.gz` with only one argument failed wit
 - `evidence/script-run-level-5.txt` — the script connecting as `bandit5`
 - `evidence/script-run-no-argument.txt` — the refusal and its exit code
 - `evidence/shellcheck-clean.txt` — ShellCheck with no findings
+
+## AI Usage Disclosure
+- **Tool:** Google Gemini
+- **Date:** 2026-12-13
+- **How it was used:** Environment setup troubleshooting (`git clone`, permissions, SSH connection workflow), step-by-step guidance through Linux CLI commands for OverTheWire Bandit Levels 0–12, input-validation structure for `scripts/bandit.sh`, and formatting `README.md` and `evidence/` logs.
+- **Verification:** Every command was executed directly by the student on the OverTheWire server and local Ubuntu environment, verified with `shellcheck`, and audited to ensure zero Bandit passwords were committed.
