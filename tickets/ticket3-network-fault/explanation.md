@@ -1,1 +1,1 @@
-<!-- Replace with 3 plain sentences for Madina: what was wrong, what you fixed, and what she will notice now. No jargon, IPs, or command names. -->
+The new Windows computer had its local office network connection turned off, which prevented it from reaching the shared folder even though regular websites still opened. I turned that connection back on and restarted the computer to make sure the setting stays active. Both the shared folder and the internet now open normally — if this happens again, please let IT know which computer is affected and what time it started.
