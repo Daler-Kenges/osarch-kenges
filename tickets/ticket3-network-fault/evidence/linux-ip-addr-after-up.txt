@@ -1,0 +1,5 @@
+# PROVES: DEAD END: after 'sudo ip link set ens33 up' ens33 is still DOWN, so the temporary fix did not hold.
+2: ens33: <BROADCAST,MULTICAST> mtu 1500 qdisc pfifo_fast state DOWN group default qlen 1000
+    link/ether 00:0c:29:87:e7:d2 brd ff:ff:ff:ff:ff:ff
+    altname enp2s1
+    altname enx000c2987e7d2

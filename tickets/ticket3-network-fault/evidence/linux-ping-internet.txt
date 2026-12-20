@@ -1,0 +1,10 @@
+# PROVES: 8.8.8.8 answers, 0% loss: traffic leaves the gateway by IP.
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=128 time=70.7 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=128 time=70.1 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=128 time=70.5 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=128 time=70.4 ms
+
+--- 8.8.8.8 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3006ms
+rtt min/avg/max/mdev = 70.143/70.432/70.727/0.210 ms

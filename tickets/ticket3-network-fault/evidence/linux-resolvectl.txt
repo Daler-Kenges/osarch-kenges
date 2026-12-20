@@ -1,0 +1,7 @@
+# PROVES: DNS server 192.168.122.2 is assigned to ens33 by DHCP.
+Link 2 (ens33)
+    Current Scopes: DNS
+         Protocols: +DefaultRoute -LLMNR -mDNS -DNSOverTLS DNSSEC=no/unsupported
+Current DNS Server: 192.168.122.2
+       DNS Servers: 192.168.122.2
+     Default Route: yes

@@ -1,0 +1,2 @@
+# PROVES: ufw is inactive (it was never touched): the firewall is not the cause and was not switched off by us.
+Status: inactive

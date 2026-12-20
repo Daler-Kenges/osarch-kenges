@@ -1,0 +1,5 @@
+# PROVES: The name google.com resolves.
+2a00:1450:4010:c05::65 google.com
+2a00:1450:4010:c05::64 google.com
+2a00:1450:4010:c05::8a google.com
+2a00:1450:4010:c05::8b google.com

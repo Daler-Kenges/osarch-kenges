@@ -1,0 +1,6 @@
+# PROVES: Windows fault 1: Ethernet 2 (Host-Only) is Admin State Disabled while Ethernet is Enabled.
+Admin State    State          Type             Interface Name
+-------------------------------------------------------------------------
+Enabled        Connected      Dedicated        Ethernet
+Disabled       Disconnected   Dedicated        Ethernet 2
+

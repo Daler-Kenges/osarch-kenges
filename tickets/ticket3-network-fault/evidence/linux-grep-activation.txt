@@ -1,0 +1,3 @@
+# PROVES: Root cause: 'activation-mode: off' in /etc/netplan/00-installer-config.yaml, generated as ActivationPolicy=always-down.
+/etc/netplan/00-installer-config.yaml:      activation-mode: off
+/run/systemd/network/10-netplan-ens33.network:ActivationPolicy=always-down

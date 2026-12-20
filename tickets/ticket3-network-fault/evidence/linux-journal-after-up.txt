@@ -1,0 +1,26 @@
+# PROVES: systemd-networkd forces the link down again right after every 'ip link set up': 'Activation policy is "always-down"'.
+Dec 20 16:19:53 lab01-shakenov systemd[1]: Started systemd-timedated.service - Time & Date Service.
+Dec 20 16:19:53 lab01-shakenov dbus-daemon[1281]: [system] Successfully activated service 'org.freedesktop.timedate1'
+Dec 20 16:20:17 lab01-shakenov systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Dec 20 16:20:17 lab01-shakenov systemd[1]: sysstat-collect.service: Deactivated successfully.
+Dec 20 16:20:17 lab01-shakenov systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Dec 20 16:20:19 lab01-shakenov sudo[2333]: pam_unix(sudo:session): session opened for user root(uid=0) by shakenov(uid=1000)
+Dec 20 16:20:19 lab01-shakenov sudo[2333]: shakenov : TTY=/dev/tty1 ; PWD=/home/shakenov ; USER=root ; COMMAND=/usr/sbin/ip link set ens33 up
+Dec 20 16:20:19 lab01-shakenov kernel: e1000: ens33 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: None
+Dec 20 16:20:19 lab01-shakenov systemd-networkd[1172]: ens33: Link UP
+Dec 20 16:20:19 lab01-shakenov systemd-networkd[1172]: ens33: Activation policy is "always-down", forcing link down.
+Dec 20 16:20:19 lab01-shakenov sudo[2333]: pam_unix(sudo:session): session closed for user root
+Dec 20 16:20:19 lab01-shakenov systemd-networkd[1172]: ens33: Gained carrier
+Dec 20 16:20:19 lab01-shakenov systemd-networkd[1172]: ens33: Link DOWN
+Dec 20 16:20:19 lab01-shakenov systemd-networkd[1172]: ens33: Lost carrier
+Dec 20 16:20:23 lab01-shakenov systemd[1]: systemd-timedated.service: Deactivated successfully.
+Dec 20 16:20:59 lab01-shakenov systemd[2106]: launchpadlib-cache-clean.service - Clean up old files in the Launchpadlib cache skipped, unmet condition check ConditionPathExists=/home/shakenov/.launchpadlib/api.launchpad.net/cache
+Dec 20 16:21:52 lab01-shakenov sudo[2358]: pam_unix(sudo:session): session opened for user root(uid=0) by shakenov(uid=1000)
+Dec 20 16:21:52 lab01-shakenov sudo[2358]: shakenov : TTY=/dev/tty1 ; PWD=/home/shakenov ; USER=root ; COMMAND=/usr/sbin/ip link set ens33 up
+Dec 20 16:21:52 lab01-shakenov systemd-networkd[1172]: ens33: Link UP
+Dec 20 16:21:52 lab01-shakenov systemd-networkd[1172]: ens33: Activation policy is "always-down", forcing link down.
+Dec 20 16:21:52 lab01-shakenov sudo[2358]: pam_unix(sudo:session): session closed for user root
+Dec 20 16:21:52 lab01-shakenov kernel: e1000: ens33 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: None
+Dec 20 16:21:52 lab01-shakenov systemd-networkd[1172]: ens33: Link DOWN
+Dec 20 16:21:55 lab01-shakenov sudo[2371]: pam_unix(sudo:session): session opened for user root(uid=0) by shakenov(uid=1000)
+Dec 20 16:21:55 lab01-shakenov sudo[2371]: shakenov : TTY=/dev/tty1 ; PWD=/home/shakenov ; USER=root ; COMMAND=/usr/bin/journalctl -n 25 --no-pager

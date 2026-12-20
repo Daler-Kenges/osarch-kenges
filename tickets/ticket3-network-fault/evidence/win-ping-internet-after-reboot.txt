@@ -1,0 +1,11 @@
+# PROVES: AFTER REBOOT, after both fixes: 8.8.8.8 answers, 0% loss (high delay of 1.2-1.6 s comes from the host's connection, not from this fault).
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=1256ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=1484ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=1459ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=1575ms TTL=128
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1256ms, Maximum = 1575ms, Average = 1443ms

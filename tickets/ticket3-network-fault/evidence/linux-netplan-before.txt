@@ -1,0 +1,7 @@
+# PROVES: The netplan file before the fix: dhcp4 is fine, the only wrong line is 'activation-mode: off'.
+network:
+  version: 2
+  ethernets:
+    ens33:
+      dhcp4: true
+      activation-mode: off

@@ -1,0 +1,6 @@
+# PROVES: The netplan file after the fix: 'activation-mode: off' removed, rest unchanged.
+network:
+  version: 2
+  ethernets:
+    ens33:
+      dhcp4: true

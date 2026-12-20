@@ -1,0 +1,43 @@
+# PROVES: AFTER REBOOT, after both fixes: Ethernet 2 has DHCP Enabled: Yes, 192.168.56.101 with mask 255.255.255.0, DHCP server 192.168.56.100.
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-3SJHSVM
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter
+   Physical Address. . . . . . . . . : 08-00-27-AB-A3-DF
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::2896:99c2:4f0:40a5%5(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.0.2.15(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Sunday, December 20, 2026 11:11:30 PM
+   Lease Expires . . . . . . . . . . : Sunday, December 20, 2026 11:20:51 PM
+   Default Gateway . . . . . . . . . : 10.0.2.1
+   DHCP Server . . . . . . . . . . . : 10.0.2.2
+   DHCPv6 IAID . . . . . . . . . . . : 101187623
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-73-03-1A-08-00-27-AB-A3-DF
+   DNS Servers . . . . . . . . . . . : 192.168.8.1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Ethernet 2:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter #2
+   Physical Address. . . . . . . . . : 08-00-27-25-C7-C4
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::7841:fad7:3fc8:76a1%7(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.56.101(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Sunday, December 20, 2026 11:11:30 PM
+   Lease Expires . . . . . . . . . . : Sunday, December 20, 2026 11:20:51 PM
+   Default Gateway . . . . . . . . . : 
+   DHCP Server . . . . . . . . . . . : 192.168.56.100
+   NetBIOS over Tcpip. . . . . . . . : Enabled

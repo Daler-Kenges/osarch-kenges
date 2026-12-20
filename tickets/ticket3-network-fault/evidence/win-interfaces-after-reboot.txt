@@ -1,0 +1,6 @@
+# PROVES: AFTER FIRST REBOOT (adapter enabled, mask not yet corrected): both adapters Enabled/Connected.
+Admin State    State          Type             Interface Name
+-------------------------------------------------------------------------
+Enabled        Connected      Dedicated        Ethernet
+Enabled        Connected      Dedicated        Ethernet 2
+

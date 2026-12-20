@@ -1,0 +1,10 @@
+# PROVES: google.com answers by name, 0% loss.
+PING google.com (173.194.221.138) 56(84) bytes of data.
+64 bytes from lm-in-f138.1e100.net (173.194.221.138): icmp_seq=1 ttl=128 time=74.0 ms
+64 bytes from lm-in-f138.1e100.net (173.194.221.138): icmp_seq=2 ttl=128 time=75.1 ms
+64 bytes from lm-in-f138.1e100.net (173.194.221.138): icmp_seq=3 ttl=128 time=74.8 ms
+64 bytes from lm-in-f138.1e100.net (173.194.221.138): icmp_seq=4 ttl=128 time=75.3 ms
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3005ms
+rtt min/avg/max/mdev = 73.985/74.796/75.305/0.500 ms

@@ -1,0 +1,6 @@
+# PROVES: Windows: Ethernet 2 is Enabled/Connected right after 'netsh interface set interface "Ethernet 2" admin=enable'.
+Admin State    State          Type             Interface Name
+-------------------------------------------------------------------------
+Enabled        Connected      Dedicated        Ethernet
+Enabled        Connected      Dedicated        Ethernet 2
+

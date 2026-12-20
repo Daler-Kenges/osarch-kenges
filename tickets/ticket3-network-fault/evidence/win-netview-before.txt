@@ -1,0 +1,5 @@
+# PROVES: DEAD END: 'net view' returned System error 5 (access denied). That is an authorisation error, not a network error, so it does not prove the adapter fault by itself.
+System error 5 has occurred.
+
+Access is denied.
+
