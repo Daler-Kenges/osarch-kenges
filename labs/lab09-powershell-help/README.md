@@ -1,8 +1,10 @@
 # Lab 9 — The Help-System Scavenger Hunt
 
-**Pair:** Kenges Daler (single-student work)
-**Date:** 27.12.2026
-**PowerShell Version:** 7.7.1
+**Pair:** Kenges Daler (single-student work).
+
+**Date:** 27.12.2026.
+
+**PowerShell Version:** PowerShell 7.7.1.
 
 ## Part 1 — PowerShell 7 Questions
 
